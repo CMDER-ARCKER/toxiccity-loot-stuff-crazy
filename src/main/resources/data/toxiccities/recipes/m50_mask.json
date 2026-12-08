@@ -1,0 +1,16 @@
+{
+  "conditions": [ { "type": "forge:mod_loaded", "modid": "locknar_armor" } ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LLL",
+    "GIG",
+    "LLL"
+  ],
+  "key": {
+    "L": { "item": "minecraft:leather" },
+    "G": { "item": "minecraft:glass_pane" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": { "item": "locknar_armor:m50_mask" }
+}

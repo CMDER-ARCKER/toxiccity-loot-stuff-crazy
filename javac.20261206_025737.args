@@ -1,0 +1,10 @@
+-proc:none
+-d
+/tmp/out
+src/main/java/com/toxiccities/GasZones.java
+src/main/java/com/toxiccities/ModItems.java
+src/main/java/com/toxiccities/ToxicCities.java
+src/main/java/com/toxiccities/GasTicker.java
+src/main/java/com/toxiccities/FieldframeBridge.java
+src/main/java/com/toxiccities/GasDetectorItem.java
+src/main/java/com/toxiccities/ToxicConfig.java

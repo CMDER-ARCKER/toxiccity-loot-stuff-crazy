@@ -1,0 +1,16 @@
+{
+  "conditions": [ { "type": "forge:mod_loaded", "modid": "locknar_armor" } ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "IPI",
+    "CCC",
+    "IPI"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "P": { "item": "minecraft:paper" },
+    "C": { "item": "minecraft:charcoal" }
+  },
+  "result": { "item": "locknar_armor:m50_filter" }
+}
